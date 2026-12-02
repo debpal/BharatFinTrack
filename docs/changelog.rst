@@ -8,7 +8,10 @@ Version 0.4.9
 
 * **Release date:** 02-Dec-2026
   
-* **Feature Additions:** Added API support for for newly launched NSE equity indices.
+* **Feature Additions:**
+
+    * Added API support for for newly launched NSE equity indices.
+    * Updated base parameters for National Pension Scheme.
 
 
 Version 0.4.8
